@@ -1,0 +1,15 @@
+fastapi==0.115.12
+uvicorn[standard]==0.34.0
+sqlalchemy==2.0.39
+pydantic==2.10.6
+pydantic-settings==2.8.1
+python-jose[cryptography]==3.3.0
+httpx==0.28.1
+alembic==1.15.1
+python-multipart==0.0.20
+swagger-ui-bundle>=1.1.0
+# OpenAI SDK (ChatGPT)
+openai>=1.30.0
+
+# SQLite async driver
+aiosqlite>=0.20.0
